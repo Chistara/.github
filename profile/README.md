@@ -15,4 +15,9 @@ inheritance, mahrieh, severance, execution fee and more). It is built for lawyer
 - Inside Claude, ChatGPT and other assistants: the [Chistara MCP server](https://github.com/Chistara/chistara-mcp)
   (`ai.hoghogh/chistara` in the official MCP Registry)
 
+**Open benchmark**
+- [Legal drafting benchmark](https://hoghogh.ai/en/benchmark): six Persian drafting tasks, blind-graded by Claude, GPT and
+  Gemini; the tasks, the rubric, our outputs, every grade and the scripts are in
+  [legal-drafting-benchmark](https://github.com/Chistara/legal-drafting-benchmark).
+
 **Contact** · [info@hoghogh.ai](mailto:info@hoghogh.ai)
