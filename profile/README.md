@@ -11,7 +11,7 @@ inheritance, mahrieh, severance, execution fee and more). It is built for lawyer
 
 **Where it runs**
 - Web: [hoghogh.ai](https://hoghogh.ai) · English site: [hoghogh.ai/en](https://hoghogh.ai/en)
-- Android: Google Play and Cafe Bazaar · iPhone and iPad: Sibapp · [all downloads](https://hoghogh.ai/download)
+- Android: Google Play, Cafe Bazaar and Myket · iPhone and iPad: Sibapp · [all downloads](https://hoghogh.ai/download)
 - Inside Claude, ChatGPT and other assistants: the [Chistara MCP server](https://github.com/Chistara/chistara-mcp)
   (`ai.hoghogh/chistara` in the official MCP Registry)
 
